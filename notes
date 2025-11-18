@@ -1,0 +1,6 @@
+ -* Las funciones importantes, nativas de Kotlin + Jetpack Compose
+  que se utilizaron fueron: *-
+
+* ModalButtonSheet(): Función Composable encargada de desplegar una
+    ventana muy bonita, desde la parte inferior de la interfaz gráfica actual.
+

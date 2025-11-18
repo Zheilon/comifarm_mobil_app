@@ -1,0 +1,5 @@
+# Archivos JSON.
+*.json
+
+# Gradle.
+/build

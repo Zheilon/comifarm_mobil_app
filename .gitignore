@@ -1,0 +1,26 @@
+# Archivos de configuración del IDE
+*.iml
+local.properties
+
+# Archivos JSON.
+*.json
+
+# Gradle
+.gradle
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Archivos del sistema.
+.DS_Store
+
+# Configs específicas de Android Studio.
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+/local.properties
